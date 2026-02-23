@@ -1,5 +1,7 @@
-import 'package:counter_mvvm/counter_view.dart';
 import 'package:flutter/material.dart';
+import 'package:movie_app/constants/app_strings.dart';
+import 'package:movie_app/constants/app_theme.dart';
+import 'package:movie_app/views/movies/movies_screen.dart';
 
 void main() => runApp(const MyApp());
 
@@ -8,6 +10,11 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(title: 'Counter MVVM App', home: CounterView());
+    return MaterialApp(
+      title: AppStrings.appNameString,
+      theme: AppTheme.lightTheme,
+      debugShowCheckedModeBanner: false,
+      home: MoviesScreen(),
+    );
   }
 }
